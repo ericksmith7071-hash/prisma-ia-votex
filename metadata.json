@@ -1,0 +1,10 @@
+
+{
+  "name": "ChartLive AI Analyzer",
+  "description": "A sophisticated AI-powered trading assistant that monitors charts in real-time using Gemini Vision and provides natural voice alerts for candle patterns and market shifts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
